@@ -1,0 +1,13 @@
+U-Boot: v2019.07 (e5aee22e4be75e75a854ab64503fc80598bc2004), with patch series 130450 (6d728091442eef24883b3adb69c78cc74b8e08a1)
+Linux: linux-4.19.y (a67e7cdde7cc7984ae24c3c81a70dc1aa34424b1)
+BusyBox: 1_31_stable (bd754746394a382e04d116df02547f61b2026da9)
+arm-eabi-gcc (GNU Toolchain for the A-profile Architecture 8.3-2019.03 (arm-rel-8.36)) 8.3.0
+Copyright (C) 2018 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+arm-linux-gnueabihf-gcc (GNU Toolchain for the A-profile Architecture 8.3-2019.03 (arm-rel-8.36)) 8.3.0
+Copyright (C) 2018 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+

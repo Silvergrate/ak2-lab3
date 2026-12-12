@@ -1,0 +1,12 @@
+/.build-report.py
+/.lab2-reference.png
+/.vm-screen.png
+/downloads/
+/sources/
+/logs/.guest-status
+/logs/build.log
+/logs/setup-ubuntu.log
+/logs/u-boot-make.log
+/logs/qemu-serial.raw
+/*.bundle
+/*.pdf

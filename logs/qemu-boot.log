@@ -1,0 +1,317 @@
+[    0.000000] Booting Linux on physical CPU 0x0
+[    0.000000] Linux version 4.19.325 (silvergrate@silvergrate-VirtualBox) (gcc version 8.3.0 (GNU Toolchain for the A-profile Architecture 8.3-2019.03 (arm-rel-8.36))) #1 SMP Sat Dec 12 17:24:47 EET 2026
+[    0.000000] CPU: ARMv7 Processor [414fc0f0] revision 0 (ARMv7), cr=10c5387d
+[    0.000000] CPU: div instructions available: patching division code
+[    0.000000] CPU: PIPT / VIPT nonaliasing data cache, PIPT instruction cache
+[    0.000000] OF: fdt: Machine model: linux,dummy-virt
+[    0.000000] random: crng init done
+[    0.000000] Memory policy: Data cache writealloc
+[    0.000000] efi: Getting EFI parameters from FDT:
+[    0.000000] efi: UEFI not found.
+[    0.000000] cma: Reserved 64 MiB at 0x5c000000
+[    0.000000] psci: probing for conduit method from DT.
+[    0.000000] psci: PSCIv1.1 detected in firmware.
+[    0.000000] psci: Using standard PSCI v0.2 function IDs
+[    0.000000] psci: Trusted OS migration not required
+[    0.000000] psci: SMC Calling Convention v1.0
+[    0.000000] percpu: Embedded 16 pages/cpu s36748 r8192 d20596 u65536
+[    0.000000] Built 1 zonelists, mobility grouping on.  Total pages: 130048
+[    0.000000] Kernel command line: root=/dev/ram0 rw console=ttyAMA0,115200 mem=512M
+[    0.000000] Dentry cache hash table entries: 65536 (order: 6, 262144 bytes)
+[    0.000000] Inode-cache hash table entries: 32768 (order: 5, 131072 bytes)
+[    0.000000] Memory: 405368K/524288K available (12288K kernel code, 1618K rwdata, 4796K rodata, 2048K init, 394K bss, 53384K reserved, 65536K cma-reserved, 0K highmem)
+[    0.000000] Virtual kernel memory layout:
+[    0.000000]     vector  : 0xffff0000 - 0xffff1000   (   4 kB)
+[    0.000000]     fixmap  : 0xffc00000 - 0xfff00000   (3072 kB)
+[    0.000000]     vmalloc : 0xe0800000 - 0xff800000   ( 496 MB)
+[    0.000000]     lowmem  : 0xc0000000 - 0xe0000000   ( 512 MB)
+[    0.000000]     pkmap   : 0xbfe00000 - 0xc0000000   (   2 MB)
+[    0.000000]     modules : 0xbf000000 - 0xbfe00000   (  14 MB)
+[    0.000000]       .text : 0x(ptrval) - 0x(ptrval)   (13280 kB)
+[    0.000000]       .init : 0x(ptrval) - 0x(ptrval)   (2048 kB)
+[    0.000000]       .data : 0x(ptrval) - 0x(ptrval)   (1619 kB)
+[    0.000000]        .bss : 0x(ptrval) - 0x(ptrval)   ( 395 kB)
+[    0.000000] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=1, Nodes=1
+[    0.000000] rcu: Hierarchical RCU implementation.
+[    0.000000] rcu: 	RCU event tracing is enabled.
+[    0.000000] rcu: 	RCU restricting CPUs from NR_CPUS=16 to nr_cpu_ids=1.
+[    0.000000] rcu: Adjusting geometry for rcu_fanout_leaf=16, nr_cpu_ids=1
+[    0.000000] NR_IRQS: 16, nr_irqs: 16, preallocated irqs: 16
+[    0.000000] GICv2m: range[mem 0x08020000-0x08020fff], SPI[80:143]
+[    0.000000] arch_timer: cp15 timer(s) running at 62.50MHz (virt).
+[    0.000000] clocksource: arch_sys_counter: mask: 0xffffffffffffff max_cycles: 0x1cd42e208c, max_idle_ns: 881590405314 ns
+[    0.000187] sched_clock: 56 bits at 62MHz, resolution 16ns, wraps every 4398046511096ns
+[    0.000343] Switching to timer-based delay loop, resolution 16ns
+[    0.005329] Console: colour dummy device 80x30
+[    0.007108] Calibrating delay loop (skipped), value calculated using timer frequency.. 125.00 BogoMIPS (lpj=625000)
+[    0.007252] CPU: Testing write buffer coherency: ok
+[    0.008407] CPU0: Spectre v2: firmware did not set auxiliary control register IBE bit, system vulnerable
+[    0.008567] CPU0: Spectre BHB: enabling loop workaround for all CPUs
+[    0.008656] pid_max: default: 32768 minimum: 301
+[    0.013953] Mount-cache hash table entries: 1024 (order: 0, 4096 bytes)
+[    0.014004] Mountpoint-cache hash table entries: 1024 (order: 0, 4096 bytes)
+[    0.036249] /cpus/cpu@0 missing clock-frequency property
+[    0.036596] CPU0: thread -1, cpu 0, socket 0, mpidr 80000000
+[    0.042031] Setting up static identity map for 0x40300000 - 0x403000a0
+[    0.044350] rcu: Hierarchical SRCU implementation.
+[    0.048275] EFI services will not be available.
+[    0.049302] smp: Bringing up secondary CPUs ...
+[    0.049392] smp: Brought up 1 node, 1 CPU
+[    0.049488] SMP: Total of 1 processors activated (125.00 BogoMIPS).
+[    0.049557] CPU: All CPU(s) started in SVC mode.
+[    0.092291] devtmpfs: initialized
+[    0.101678] VFP support v0.3: implementor 41 architecture 4 part 30 variant f rev 0
+[    0.121864] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 19112604462750000 ns
+[    0.122746] futex hash table entries: 256 (order: 2, 16384 bytes)
+[    0.129451] pinctrl core: initialized pinctrl subsystem
+[    0.143443] DMI not present or invalid.
+[    0.150061] NET: Registered protocol family 16
+[    0.170872] DMA: preallocated 256 KiB pool for atomic coherent allocations
+[    0.176531] cpuidle: using governor menu
+[    0.177237] No ATAGs?
+[    0.178729] hw-breakpoint: found 5 (+1 reserved) breakpoint and 4 watchpoint registers.
+[    0.178801] hw-breakpoint: maximum watchpoint size is 8 bytes.
+[    0.182721] Serial: AMBA PL011 UART driver
+[    0.216085] 9000000.pl011: ttyAMA0 at MMIO 0x9000000 (irq = 54, base_baud = 0) is a PL011 rev1
+[    0.228027] console [ttyAMA0] enabled
+[    0.275850] vgaarb: loaded
+[    0.278843] SCSI subsystem initialized
+[    0.281598] usbcore: registered new interface driver usbfs
+[    0.282002] usbcore: registered new interface driver hub
+[    0.282333] usbcore: registered new device driver usb
+[    0.285412] pps_core: LinuxPPS API ver. 1 registered
+[    0.285550] pps_core: Software ver. 5.3.6 - Copyright 2005-2007 Rodolfo Giometti <giometti@linux.it>
+[    0.285795] PTP clock support registered
+[    0.286387] EDAC MC: Ver: 3.0.0
+[    0.307813] clocksource: Switched to clocksource arch_sys_counter
+[    0.440115] NET: Registered protocol family 2
+[    0.441682] IP idents hash table entries: 8192 (order: 4, 65536 bytes)
+[    0.446914] tcp_listen_portaddr_hash hash table entries: 512 (order: 0, 6144 bytes)
+[    0.447332] TCP established hash table entries: 4096 (order: 2, 16384 bytes)
+[    0.447661] TCP bind hash table entries: 4096 (order: 3, 32768 bytes)
+[    0.447938] TCP: Hash tables configured (established 4096 bind 4096)
+[    0.449849] UDP hash table entries: 256 (order: 1, 8192 bytes)
+[    0.450428] UDP-Lite hash table entries: 256 (order: 1, 8192 bytes)
+[    0.451658] NET: Registered protocol family 1
+[    0.454791] RPC: Registered named UNIX socket transport module.
+[    0.454943] RPC: Registered udp transport module.
+[    0.455058] RPC: Registered tcp transport module.
+[    0.455131] RPC: Registered tcp NFSv4.1 backchannel transport module.
+[    0.461216] Trying to unpack rootfs image as initramfs...
+[    1.835106] Freeing initrd memory: 25128K
+[    1.838967] Initialise system trusted keyrings
+[    1.841064] workingset: timestamp_bits=30 max_order=17 bucket_order=0
+[    1.851809] squashfs: version 4.0 (2009/01/31) Phillip Lougher
+[    1.854456] NFS: Registering the id_resolver key type
+[    1.854816] Key type id_resolver registered
+[    1.854950] Key type id_legacy registered
+[    1.855445] ntfs: driver 2.1.32 [Flags: R/O].
+[    1.864031] Key type asymmetric registered
+[    1.864243] Asymmetric key parser 'x509' registered
+[    1.864622] Block layer SCSI generic (bsg) driver version 0.4 loaded (major 246)
+[    1.864931] io scheduler noop registered
+[    1.865040] io scheduler deadline registered
+[    1.865471] io scheduler cfq registered (default)
+[    1.865939] io scheduler mq-deadline registered
+[    1.866065] io scheduler kyber registered
+[    1.884343] pl061_gpio 9030000.pl061: PL061 GPIO chip @0x09030000 registered
+[    1.891279] pci-host-generic 4010000000.pcie: host bridge /pcie@10000000 ranges:
+[    1.891970] pci-host-generic 4010000000.pcie:    IO 0x3eff0000..0x3effffff -> 0x00000000
+[    1.892611] pci-host-generic 4010000000.pcie:   MEM 0x10000000..0x3efeffff -> 0x10000000
+[    1.892823] pci-host-generic 4010000000.pcie:   MEM 0x8000000000..0xffffffffff -> 0x8000000000
+[    1.893805] pci-host-generic 4010000000.pcie: can't claim ECAM area [mem 0x10000000-0x1fffffff]: address conflict with pcie@10000000 [mem 0x10000000-0x3efeffff]
+[    1.894665] pci-host-generic: probe of 4010000000.pcie failed with error -16
+[    1.982835] Serial: 8250/16550 driver, 4 ports, IRQ sharing enabled
+[    1.987769] SuperH (H)SCI(F) driver initialized
+[    1.989710] msm_serial: driver initialized
+[    1.990105] STMicroelectronics ASC driver initialized
+[    1.991600] STM32 USART driver initialized
+[    2.024464] brd: module loaded
+[    2.035750] loop: module loaded
+[    2.050325] CAN device driver interface
+[    2.051482] bgmac_bcma: Broadcom 47xx GBit MAC driver loaded
+[    2.052800] e1000e: Intel(R) PRO/1000 Network Driver - 3.2.6-k
+[    2.052921] e1000e: Copyright(c) 1999 - 2015 Intel Corporation.
+[    2.053155] igb: Intel(R) Gigabit Ethernet Network Driver - version 5.4.0-k
+[    2.053298] igb: Copyright (c) 2007-2014 Intel Corporation.
+[    2.058511] pegasus: v0.9.3 (2013/04/25), Pegasus/Pegasus II USB Ethernet driver
+[    2.058721] usbcore: registered new interface driver pegasus
+[    2.058941] usbcore: registered new interface driver asix
+[    2.059071] usbcore: registered new interface driver ax88179_178a
+[    2.059287] usbcore: registered new interface driver cdc_ether
+[    2.059455] usbcore: registered new interface driver smsc75xx
+[    2.059637] usbcore: registered new interface driver smsc95xx
+[    2.059800] usbcore: registered new interface driver net1080
+[    2.059932] usbcore: registered new interface driver cdc_subset
+[    2.060103] usbcore: registered new interface driver zaurus
+[    2.060276] usbcore: registered new interface driver cdc_ncm
+[    2.063247] ehci_hcd: USB 2.0 'Enhanced' Host Controller (EHCI) Driver
+[    2.063450] ehci-pci: EHCI PCI platform driver
+[    2.063870] ehci-platform: EHCI generic platform driver
+[    2.064279] ehci-omap: OMAP-EHCI Host Controller driver
+[    2.064529] ehci-orion: EHCI orion driver
+[    2.064819] SPEAr-ehci: EHCI SPEAr driver
+[    2.065066] ehci-st: EHCI STMicroelectronics driver
+[    2.065336] ehci-exynos: EHCI EXYNOS driver
+[    2.065763] ehci-atmel: EHCI Atmel driver
+[    2.066124] tegra-ehci: Tegra EHCI driver
+[    2.066428] ohci_hcd: USB 1.1 'Open' Host Controller (OHCI) Driver
+[    2.066653] ohci-pci: OHCI PCI platform driver
+[    2.066963] ohci-platform: OHCI generic platform driver
+[    2.067288] SPEAr-ohci: OHCI SPEAr driver
+[    2.067569] ohci-st: OHCI STMicroelectronics driver
+[    2.067838] ohci-atmel: OHCI Atmel driver
+[    2.069149] usbcore: registered new interface driver usb-storage
+[    2.069707] usbcore: registered new interface driver usbserial_generic
+[    2.070047] usbserial: USB Serial support registered for generic
+[    2.070354] usbcore: registered new interface driver ftdi_sio
+[    2.070548] usbserial: USB Serial support registered for FTDI USB Serial Device
+[    2.070711] usbcore: registered new interface driver pl2303
+[    2.070816] usbserial: USB Serial support registered for pl2303
+[    2.071010] usbcore: registered new interface driver usb_serial_simple
+[    2.071136] usbserial: USB Serial support registered for carelink
+[    2.071294] usbserial: USB Serial support registered for flashloader
+[    2.071444] usbserial: USB Serial support registered for funsoft
+[    2.071552] usbserial: USB Serial support registered for google
+[    2.071658] usbserial: USB Serial support registered for hp4x
+[    2.071801] usbserial: USB Serial support registered for kaufmann
+[    2.071912] usbserial: USB Serial support registered for libtransistor
+[    2.072040] usbserial: USB Serial support registered for moto_modem
+[    2.072203] usbserial: USB Serial support registered for motorola_tetra
+[    2.072317] usbserial: USB Serial support registered for nokia
+[    2.072474] usbserial: USB Serial support registered for novatel_gps
+[    2.072607] usbserial: USB Serial support registered for siemens_mpi
+[    2.072723] usbserial: USB Serial support registered for suunto
+[    2.072827] usbserial: USB Serial support registered for vivopay
+[    2.072977] usbserial: USB Serial support registered for zio
+[    2.083454] rtc-pl031 9010000.pl031: rtc core: registered pl031 as rtc0
+[    2.086537] i2c /dev entries driver
+[    2.101846] sdhci: Secure Digital Host Controller Interface driver
+[    2.102002] sdhci: Copyright(c) Pierre Ossman
+[    2.103937] Synopsys Designware Multimedia Card Interface Driver
+[    2.105604] sdhci-pltfm: SDHCI platform and OF driver helper
+[    2.109472] ledtrig-cpu: registered to indicate activity on CPUs
+[    2.110994] usbcore: registered new interface driver usbhid
+[    2.111139] usbhid: USB HID core driver
+[    2.118029] NET: Registered protocol family 10
+[    2.125777] Segment Routing with IPv6
+[    2.126403] sit: IPv6, IPv4 and MPLS over IPv4 tunneling driver
+[    2.129792] NET: Registered protocol family 17
+[    2.130444] can: controller area network core (rev 20170425 abi 9)
+[    2.130954] NET: Registered protocol family 29
+[    2.131138] can: raw protocol (rev 20170425)
+[    2.131394] can: broadcast manager protocol (rev 20170425 t)
+[    2.131598] can: netlink gateway (rev 20170425) max_hops=1
+[    2.132801] Key type dns_resolver registered
+[    2.133313] ThumbEE CPU extension supported.
+[    2.133461] Registering SWP/SWPB emulation handler
+[    2.135568] Loading compiled-in X.509 certificates
+[    2.148152] input: gpio-keys as /devices/platform/gpio-keys/input/input0
+[    2.152107] rtc-pl031 9010000.pl031: setting system clock to 2026-12-12 15:39:31 UTC (1797089971)
+[    2.159754] uart-pl011 9000000.pl011: no DMA platform data
+[    2.288868] Freeing unused kernel memory: 2048K
+[    2.296963] Run /init as init process
+
+Please press Enter to activate this console. 
+/ # uname -a
+Linux (none) 4.19.325 #1 SMP Sat Dec 12 17:24:47 EET 2026 armv7l GNU/Linux
+/ # ls -l
+total 0
+drwxrwxr-x    2 root     root             0 Dec 12 15:37 bin
+drwxrwxr-x    2 root     root             0 Dec 12 15:37 boot
+drwxrwxr-x    3 root     root             0 Dec 12 15:39 dev
+drwxrwxr-x    3 root     root             0 Dec 12 15:37 etc
+lrwxrwxrwx    1 root     root            11 Dec 12 15:37 init -> bin/busybox
+drwxrwxr-x    3 root     root             0 Dec 12 15:37 lib
+lrwxrwxrwx    1 root     root            11 Dec 12 15:37 linuxrc -> bin/busybox
+dr-xr-xr-x   91 root     root             0 Jan  1  1970 proc
+drwxrwxr-x    2 root     root             0 Dec 12 15:37 root
+drwxrwxr-x    2 root     root             0 Dec 12 15:37 sbin
+dr-xr-xr-x   12 root     root             0 Dec 12 15:39 sys
+drwxrwxr-x    2 root     root             0 Dec 12 15:37 tmp
+drwxrwxr-x    4 root     root             0 Dec 12 15:37 usr
+/ # dmesg | grep init
+[    0.000000] random: crng init done
+[    0.000000] Memory: 405368K/524288K available (12288K kernel code, 1618K rwdata, 4796K rodata, 2048K init, 394K bss, 53384K reserved, 65536K cma-reserved, 0K highmem)
+[    0.000000]       .init : 0x(ptrval) - 0x(ptrval)   (2048 kB)
+[    0.092291] devtmpfs: initialized
+[    0.129451] pinctrl core: initialized pinctrl subsystem
+[    0.278843] SCSI subsystem initialized
+[    0.461216] Trying to unpack rootfs image as initramfs...
+[    1.835106] Freeing initrd memory: 25128K
+[    1.987769] SuperH (H)SCI(F) driver initialized
+[    1.989710] msm_serial: driver initialized
+[    1.990105] STMicroelectronics ASC driver initialized
+[    1.991600] STM32 USART driver initialized
+[    2.296963] Run /init as init process
+/ # busybox --help | head -15
+BusyBox v1.31.1 (2026-12-12 17:36:57 EET) multi-call binary.
+BusyBox is copyrighted by many authors between 1998-2015.
+Licensed under GPLv2. See source distribution for detailed
+copyright notices.
+
+Usage: busybox [function [arguments]...]
+   or: busybox --list[-full]
+   or: busybox --show SCRIPT
+   or: busybox --install [-s] [DIR]
+   or: function [arguments]...
+
+	BusyBox is a multi-call binary that combines many common Unix
+	utilities into a single executable.  Most people will create a
+	link to busybox for each function they wish to use and BusyBox
+	will act like whatever it was invoked as.
+/ # uname -m
+armv7l
+/ # cat /proc/cmdline
+root=/dev/ram0 rw console=ttyAMA0,115200 mem=512M
+/ # ps
+PID   USER     TIME  COMMAND
+    1 root      0:02 init
+    2 root      0:00 [kthreadd]
+    3 root      0:00 [rcu_gp]
+    4 root      0:00 [rcu_par_gp]
+    5 root      0:00 [kworker/0:0-mm_]
+    6 root      0:00 [kworker/0:0H]
+    7 root      0:00 [kworker/u2:0-ev]
+    8 root      0:00 [mm_percpu_wq]
+    9 root      0:00 [ksoftirqd/0]
+   10 root      0:00 [rcu_sched]
+   11 root      0:00 [rcu_bh]
+   12 root      0:00 [migration/0]
+   13 root      0:00 [cpuhp/0]
+   14 root      0:00 [kdevtmpfs]
+   15 root      0:00 [kworker/0:1-eve]
+   16 root      0:00 [oom_reaper]
+   17 root      0:00 [writeback]
+   18 root      0:00 [kcompactd0]
+   19 root      0:00 [crypto]
+   20 root      0:00 [kblockd]
+   21 root      0:00 [ata_sff]
+   22 root      0:00 [edac-poller]
+   23 root      0:00 [devfreq_wq]
+   24 root      0:00 [watchdogd]
+   25 root      0:00 [rpciod]
+   26 root      0:00 [kworker/u3:0]
+   27 root      0:00 [xprtiod]
+   28 root      0:00 [kswapd0]
+   29 root      0:00 [nfsiod]
+   42 root      0:00 [kworker/u2:1-ev]
+   43 root      0:00 [ipv6_addrconf]
+   49 root      0:00 -/bin/sh
+   50 root      0:00 init
+   51 root      0:00 init
+   52 root      0:00 init
+   61 root      0:00 [kworker/u2:2-ev]
+   71 root      0:00 ps
+/ # poweroff
+/ # umount: can't unmount /: Invalid argument
+swapoff: can't open '/etc/fstab': No such file or directory
+
+The system is going down NOW!
+
+Sent SIGTERM to all processes
+
+Sent SIGKILL to all processes
+
+Requesting system poweroff
+[    6.952309] reboot: Power down
